@@ -1,24 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { useState } from "react";
+import Login from "./pages/Login";
+import Products from "./pages/Products";
+import Signup from "./pages/Signup";
+import Landing from "./components/Landing";
 
 function App() {
+  const [user, setUser] = useState(
+    JSON.parse(localStorage.getItem("loggedInUser"))
+  );
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+         
+        <Route path="/" element={<Landing/>} />
+        <Route path="/Signup" element={<Signup/>}/>
+        <Route path="/login" element={<Login setUser={setUser} />} />
+
+        <Route
+          path="/products"
+          element={<Products user={user} setUser={setUser} />}
+        />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

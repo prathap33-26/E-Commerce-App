@@ -1,0 +1,127 @@
+
+.landing {
+  background-color: #ffffff;
+  color: #111827;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 20px;
+}
+
+.hero {
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #4b5563;
+  margin: 6px 0;
+}
+
+.hero button {
+  margin-top: 30px;
+  padding: 14px 32px;
+  font-size: 16px;
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #000000;
+}
+
+.offers h2,
+.topbuys h2,
+.why h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.offer-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.offer-card {
+  background-color: #f9fafb;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+.offer-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.offer-card p {
+  font-size: 15px;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.offer-card button {
+  padding: 10px 18px;
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.topbuys-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.topbuy-card {
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+}
+
+.topbuy-card p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.topbuy-card button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.why ul {
+  list-style: none;
+  padding: 0;
+}
+
+.why li {
+  font-size: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
